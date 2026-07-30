@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hayati AI</title>
+    <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">HA</span>
+                <div>
+                    <h1>Hayati AI</h1>
+                    <p>Der digitale Pflegeberater</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-layout" aria-live="polite">
+            <section id="chatWindow" class="chat-window" aria-label="Chatverlauf">
+                <article class="message message-assistant">
+                    <p>Guten Tag!<br />Ich bin Hayati AI.<br />Wie kann ich Ihnen heute helfen?</p>
+                </article>
+            </section>
+
+            <form id="chatForm" class="chat-form" autocomplete="off">
+                <label for="messageInput" class="sr-only">Ihre Nachricht</label>
+                <input
+                    id="messageInput"
+                    name="message"
+                    type="text"
+                    placeholder="Schreiben Sie Ihre Nachricht..."
+                    required
+                />
+                <button type="submit">Senden</button>
+            </form>
+        </main>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

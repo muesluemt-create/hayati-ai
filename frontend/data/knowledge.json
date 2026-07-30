@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "title": "HKP",
+      "description": "Haeusliche Krankenpflege nach SGB V.",
+      "keywords": [
+        "HKP",
+        "Verordnung",
+        "Arzt",
+        "Krankenkasse"
+      ],
+      "typicalQuestions": [
+        "Welche Diagnose?",
+        "Welche Krankenkasse?",
+        "Welche Leistung?"
+      ],
+      "documents": [
+        "Verordnung",
+        "Genehmigung",
+        "Ablehnung"
+      ]
+    },
+    {
+      "title": "Pflegegrad",
+      "description": "Einstufung der Pflegebeduerftigkeit in Pflegegrade 1 bis 5.",
+      "keywords": [
+        "Pflegegrad",
+        "Begutachtung",
+        "MD",
+        "Widerspruch"
+      ],
+      "typicalQuestions": [
+        "Wie beantrage ich einen Pflegegrad?",
+        "Wie laeuft die Begutachtung ab?",
+        "Was tun bei Ablehnung?"
+      ],
+      "documents": [
+        "Antrag",
+        "Gutachten",
+        "Bescheid"
+      ]
+    },
+    {
+      "title": "Verhinderungspflege",
+      "description": "Ersatzpflege bei Ausfall der privaten Pflegeperson.",
+      "keywords": [
+        "Verhinderungspflege",
+        "Ersatzpflege",
+        "Urlaub",
+        "Abrechnung"
+      ],
+      "typicalQuestions": [
+        "Wer darf die Ersatzpflege uebernehmen?",
+        "Welche Kosten werden uebernommen?",
+        "Ist stundenweise Nutzung moeglich?"
+      ],
+      "documents": [
+        "Antrag",
+        "Rechnungen",
+        "Nachweise"
+      ]
+    },
+    {
+      "title": "Tagespflege",
+      "description": "Teilstationaere Versorgung und Betreuung am Tag.",
+      "keywords": [
+        "Tagespflege",
+        "Teilstationaer",
+        "Fahrdienst",
+        "Entlastung"
+      ],
+      "typicalQuestions": [
+        "Wie wird Tagespflege finanziert?",
+        "Welche Leistungen sind enthalten?",
+        "Kann ich ambulante Pflege kombinieren?"
+      ],
+      "documents": [
+        "Kostenvoranschlag",
+        "Bewilligung",
+        "Leistungsnachweis"
+      ]
+    },
+    {
+      "title": "Hauswirtschaft",
+      "description": "Unterstuetzung im Haushalt zur Entlastung im Alltag.",
+      "keywords": [
+        "Hauswirtschaft",
+        "Haushaltshilfe",
+        "Reinigung",
+        "Einkauf"
+      ],
+      "typicalQuestions": [
+        "Welche hauswirtschaftlichen Leistungen sind moeglich?",
+        "Wer uebernimmt die Kosten?",
+        "Wie oft kann Hilfe in Anspruch genommen werden?"
+      ],
+      "documents": [
+        "Leistungsplan",
+        "Angebot",
+        "Nachweis"
+      ]
+    },
+    {
+      "title": "Beratungseinsatz",
+      "description": "Pflichtberatung fuer Pflegegeldbeziehende nach SGB XI.",
+      "keywords": [
+        "Beratungseinsatz",
+        "Beratungsbesuch",
+        "Pflegegeld",
+        "Fristen"
+      ],
+      "typicalQuestions": [
+        "Wie oft ist der Beratungseinsatz erforderlich?",
+        "Wer darf den Einsatz durchfuehren?",
+        "Was passiert bei versaeumtem Termin?"
+      ],
+      "documents": [
+        "Nachweisformular",
+        "Terminbestaetigung",
+        "Meldung an Pflegekasse"
+      ]
+    }
+  ]
+}
